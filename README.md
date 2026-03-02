@@ -12,6 +12,10 @@
 
 - `docs/specs/ai-component-interface-standard-example.zh-TW.md`
 - `docs/specs/ai-component-interface-standard-example.en.md`
+- `docs/specs/primitives-tree-architecture.zh-TW.md`
+- `docs/specs/primitives-tree-architecture.en.md`
+- `docs/specs/tree-logic-contract-driven-development.zh-TW.md`
+- `docs/specs/tree-logic-contract-driven-development.en.md`
 
 ## 適用範圍
 
