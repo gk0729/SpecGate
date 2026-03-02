@@ -36,3 +36,12 @@
 ## Release 範本
 
 - `docs/releases/RELEASE_TEMPLATE.md`（可直接複製到任何倉庫使用）
+
+## Playbooks（一次照做）
+
+- `docs/playbooks/QUICKSTART.zh-TW.md`
+- `docs/playbooks/PR_GATE_CHECKLIST.zh-TW.md`
+- `docs/playbooks/AI_PROMPT_TEMPLATES.zh-TW.md`
+- `docs/playbooks/AB_METRICS_TEMPLATE.zh-TW.md`
+- `docs/playbooks/VERSIONING_CADENCE.zh-TW.md`
+- `docs/announcements/release-announcement-v1.0.1-draft.md`
