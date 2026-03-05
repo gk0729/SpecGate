@@ -1,0 +1,29 @@
+normalize_key,name,model_class,tier,is_atomic,can_be_derived_from,languages_support,description
+ADD,ADD (加法),State,Core,True,—,100%,算術運算基礎
+SUB,SUB (減法),State,Core,True,—,100%,算術運算基礎
+AND_logic,AND (邏輯與),State,Core,True,—,100%,邏輯運算基礎
+OR_logic,OR (邏輯或),State,Core,True,—,100%,邏輯運算基礎
+NOT_logic,NOT (邏輯非),State,Core,True,—,100%,邏輯運算基礎
+ASSIGN,= (賦值),State,Core,True,—,100%,狀態改變
+JMP,JMP (無條件跳轉),Control,Core,True,—,100%,無條件控制流
+JE,JE/JZ (條件跳轉),Control,Core,True,—,100%,條件控制流
+HALT,HALT (停機),Control,Core,True,—,100%,計算終止
+LOAD,LOAD (載入),Data,Core,True,—,100%,記憶體讀取
+STORE,STORE (存儲),Data,Core,True,—,100%,記憶體寫入
+LAMBDA_ABS,λ-abstraction (函數抽象),Function,Core,True,—,70%,Lambda演算基礎
+LAMBDA_APP,Application (應用),Function,Core,True,—,70%,Lambda演算基礎
+MALLOC,MALLOC (動態分配),Data,System,False,LOAD; STORE,95%,堆記憶體分配
+FREE,FREE (釋放),Data,System,False,LOAD; STORE,90%,堆記憶體釋放
+LOCK,LOCK (鎖定),Concurrency,System,False,—,95%,互斥同步
+CAS,CAS (比較交換),Concurrency,System,False,—,85%,原子操作
+OPEN_FILE,OPEN (開啟檔案),External,System,False,—,100%,檔案I/O
+READ_FILE,READ (讀取檔案),External,System,False,—,100%,檔案I/O
+WRITE_FILE,WRITE (寫入檔案),External,System,False,—,100%,檔案I/O
+MUL,MUL (乘法),State,Derived,False,ADD; JE; JMP,100%,可用ADD迴圈實現
+DIV,DIV (除法),State,Derived,False,SUB; JE; JMP,100%,可用SUB迴圈實現
+IF,IF-THEN-ELSE (條件判斷),Control,Derived,False,JE; JMP,100%,可用JE實現
+WHILE,WHILE (迴圈),Control,Derived,False,JE; JMP,100%,可用JE/JMP實現
+FOR,FOR (計數迴圈),Control,Derived,False,WHILE; ADD,100%,可用WHILE實現
+MAP,MAP (映射),Function,Derived,False,LAMBDA_ABS; LAMBDA_APP; WHILE,85%,可用λ+WHILE定義
+FILTER,FILTER (過濾),Function,Derived,False,LAMBDA_ABS; LAMBDA_APP; IF,85%,可用λ+IF定義
+REDUCE,REDUCE (歸約),Function,Derived,False,LAMBDA_ABS; LAMBDA_APP,80%,可用λ+遞迴定義
